@@ -1,0 +1,1 @@
+# MINGW64-c-Users-ELCOT-python-git-lab1
